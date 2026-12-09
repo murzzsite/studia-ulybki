@@ -88,6 +88,14 @@ form .agree{display:flex;gap:10px;font-weight:400;font-size:.88rem}
 .big{font:600 1.45rem var(--d);text-decoration:none;white-space:nowrap}
 footer{margin-top:64px;padding-top:24px;padding-bottom:110px;border-top:1px solid var(--line);font-size:.85rem;color:var(--mut)}
 .warn{font:600 clamp(1.05rem,2.6vw,1.7rem)/1.3 var(--d);color:var(--ink);text-transform:uppercase;margin-bottom:14px}
+.faq__l{margin-top:32px;border-top:2px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font:500 clamp(1.05rem,2.4vw,1.5rem)/1.3 var(--d);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:50%;translate:0 -50%;font-size:1.6rem;color:var(--teal);transition:rotate .25s}
+.faq details[open] summary::after{rotate:45deg}
+.faq summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.faq details p{padding:0 0 22px;max-width:46em;color:var(--mut)}
 @media(max-width:860px){
 .depth:not(.pinned) .depth__stage{position:static}
 .bar nav{display:none}.logo span{font-size:.95rem}.bar__tel{font-size:.9rem}

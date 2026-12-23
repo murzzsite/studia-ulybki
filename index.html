@@ -59,7 +59,7 @@
 
 <section class="ask wrap" aria-labelledby="ah"><div><h2 id="ah">Шесть вопросов, чтобы не лечиться «по шаблону»</h2><p class="sub">Возьмите на приём, в нашу клинику или любую другую. Отмечайте по ходу разговора.</p>
 <p class="ask__n" aria-live="polite"><b id="qn">0</b> из 6</p>
-<a class="btn btn--line" href="https://t.me/studia_ulibki_bot" target="_blank" rel="noopener">Открыть чат-бот в Telegram</a></div><ol class="ask__l" id="qs"><li><label><input type="checkbox"><span>Вас выслушали до того, как взялись за инструмент</span></label></li><li><label><input type="checkbox"><span>Вам показали причину, а не просто назвали процедуру</span></label></li><li><label><input type="checkbox"><span>План лечения записан, а не «посмотрим по ходу»</span></label></li><li><label><input type="checkbox"><span>Понятно, что срочно, а что может подождать</span></label></li><li><label><input type="checkbox"><span>Понятно, из чего состоит цена и что значит «от»</span></label></li><li><label><input type="checkbox"><span>Можно сказать «стоп» и взять паузу</span></label></li></ol></section>
+<a class="btn btn--line" href="https://t.me/studia_ulibki_bot" target="_blank" rel="noopener">Открыть чат-бот в Telegram</a></div><ol class="ask__l ym-hide-content" id="qs"><li><label><input type="checkbox"><span>Вас выслушали до того, как взялись за инструмент</span></label></li><li><label><input type="checkbox"><span>Вам показали причину, а не просто назвали процедуру</span></label></li><li><label><input type="checkbox"><span>План лечения записан, а не «посмотрим по ходу»</span></label></li><li><label><input type="checkbox"><span>Понятно, что срочно, а что может подождать</span></label></li><li><label><input type="checkbox"><span>Понятно, из чего состоит цена и что значит «от»</span></label></li><li><label><input type="checkbox"><span>Можно сказать «стоп» и взять паузу</span></label></li></ol></section>
 
 <section class="faq wrap" id="faq" aria-labelledby="qh"><h2 id="qh" data-reveal>Блог: ответы на частые вопросы</h2><p class="sub">Что чаще всего спрашивают пациенты и как с этим быть. Остальное подскажет врач на приёме.</p>
 <div class="faq__l">
@@ -70,7 +70,7 @@
 </div></section>
 
 <section class="form wrap" id="form" aria-labelledby="fh"><div><h2 id="fh">Запись на приём</h2><p class="sub">Оставьте имя и телефон, администратор свяжется и подберёт время. Тревожно или был неприятный опыт? Напишите об этом в комментарии, это важно знать заранее.</p></div>
-<form id="leadForm" novalidate>
+<form id="leadForm" class="ym-hide-content" novalidate>
 <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <label><span>Имя</span><input name="name" autocomplete="name" required></label>
 <label><span>Телефон</span><input name="contact" type="tel" autocomplete="tel" required></label>
@@ -86,6 +86,6 @@
 </main>
 <footer class="wrap"><p class="warn">Имеются противопоказания, необходима консультация специалиста</p>
 <p>ООО «Студия улыбки», ИНН 3459006468, ОГРН 1133443030951. Медицинская лицензия № Л041-01146-34/00293246. Информация на странице не является публичной офертой. <a href="privacy.html">Политика конфиденциальности</a></p></footer>
-<script src="notice.js" defer data-ink="#17353a" data-accent="#0d7482"></script>
+<script src="notice.js?v=2" defer data-ink="#17353a" data-accent="#0d7482"></script>
 <script>addEventListener('load',function(){try{if(location.hostname!=='localhost')navigator.sendBeacon('https://lead-relay.leestygpt.workers.dev/hit',JSON.stringify({s:'studia-ulybki',p:location.pathname,r:document.referrer}))}catch(e){}})</script>
 </body></html>

@@ -11,7 +11,7 @@
       k=e.createElement(t); a=e.getElementsByTagName(t)[0]; k.async=1; k.src=r;
       a.parentNode.insertBefore(k,a);
     })(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=115134045','ym');
-    ym(115134045,'init',{ssr:true,webvisor:true,clickmap:true,ecommerce:'dataLayer',referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});
+    ym(115134045,'init',{ssr:true,webvisor:false,clickmap:false,ecommerce:'dataLayer',referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});
   }
   if (chosen === 'yes') startAnalytics();
   if (chosen === 'yes' || chosen === 'no') return;
